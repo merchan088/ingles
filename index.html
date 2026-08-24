@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic English Portfolio - David Merchan Saldaña</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Playfair+Display:ital,wght@0,600;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="brand-logo">&lt;English<span>Portfolio</span> /&gt;</a>
+            
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <ul>
+                    <li><a href="#hero" class="nav-link active" data-en="Home" data-es="Inicio">Home</a></li>
+                    <li><a href="#app" class="nav-link" data-en="App" data-es="Aplicación">App</a></li>
+                    <li><a href="#game" class="nav-link" data-en="Game" data-es="Juego">Game</a></li>
+                    <li><a href="#yogurt" class="nav-link" data-en="Yogurt" data-es="Yogurt">Yogurt</a></li>
+                    <li><a href="#restaurant" class="nav-link" data-en="Menu" data-es="Menú">Menu</a></li>
+                    <li><a href="#cv" class="nav-link" data-en="CV" data-es="Hoja de Vida">CV</a></li>
+                    <li><a href="#bogota" class="nav-link" data-en="Bogotá" data-es="Bogotá">Bogotá</a></li>
+                    <li><a href="#opinion" class="nav-link" data-en="Opinion" data-es="Opinión">Opinion</a></li>
+                    <li>
+                        <button id="lang-btn" class="lang-btn" onclick="toggleLanguage()">
+                            <span id="lang-text">ES</span> 🌐
+                        </button>
+                    </li>
+                    <!-- BOTÓN MODO CLARO / OSCURO -->
+                    <li>
+                        <button id="theme-btn" class="theme-btn" onclick="toggleTheme()" aria-label="Toggle Theme">
+                            <span id="theme-icon">🌙</span>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content fade-in">
+            <span class="badge" data-en="English Class Showcase" data-es="Muestra de Clase de Inglés">English Class Showcase</span>
+            <h1 data-en="My English Projects" data-es="Mis Proyectos de Inglés">My English Projects</h1>
+            <p data-en="A curated collection of academic projects developed for English class, demonstrating software concepts, interactive design, culinary concepts, and professional profiles." data-es="Una colección seleccionada de proyectos académicos desarrollados para la clase de inglés, demostrando conceptos de software, diseño interactivo, conceptos culinarios y perfiles profesionales.">A curated collection of academic projects developed for English class, demonstrating software concepts, interactive design, culinary concepts, and professional profiles.</p>
+            <div class="hero-buttons">
+                <a href="#app" class="btn btn-primary" data-en="Explore Projects ↓" data-es="Explorar Proyectos ↓">Explore Projects ↓</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <!-- 01. APP SECTION (SENA MUSIC) -->
+        <section class="project-section section-app reveal" id="app">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 data-en="Mobile & Web Application" data-es="Aplicación Móvil y Web">Mobile & Web Application</h2>
+            </div>
+
+            <div class="project-card">
+                <div class="project-media">
+                    <img src="img/senamusic.jpg" alt="SENAMUSIC App Preview" class="project-img">
+                </div>
+                <div class="project-details">
+                    <h3 class="project-title">SENA MUSIC</h3>
+                    
+                    <div class="info-block">
+                        <h4 data-en="Description" data-es="Descripción">Description</h4>
+                        <p data-en="SENAMUSIC is designed for students who want to listen to music while studying, young people who enjoy discovering new songs, and music lovers who want an easy and modern app." data-es="SENAMUSIC está diseñada para estudiantes que quieren escuchar música mientras estudian, jóvenes que disfrutan descubrir nuevas canciones y amantes de la música que buscan una aplicación fácil y moderna.">SENAMUSIC is designed for students who want to listen to music while studying, young people who enjoy discovering new songs, and music lovers who want an easy and modern app.</p>
+                    </div>
+
+                    <div class="info-block">
+                        <h4 data-en="Objective" data-es="Objetivo">Objective</h4>
+                        <p data-en="To provide an accessible space where music helps people relax and reduce stress, offering entertainment anywhere and creating a community through music." data-es="Ofrecer un espacio accesible donde la música ayude a las personas a relajarse y reducir el estrés, brindando entretenimiento en cualquier lugar y creando una comunidad a través de la música.">To provide an accessible space where music helps people relax and reduce stress, offering entertainment anywhere and creating a community through music.</p>
+                    </div>
+
+                    <div class="info-block">
+                        <h4 data-en="Key Features" data-es="Características Principales">Key Features</h4>
+                        <ul class="feature-list">
+                            <li data-en="Play music online and create personalized playlists" data-es="Reproducir música en línea y crear listas de reproducción personalizadas">Play music online and create personalized playlists</li>
+                            <li data-en="Search songs and artists with favorite songs option" data-es="Buscar canciones y artistas con opción de guardado en favoritos">Search songs and artists with favorite songs option</li>
+                            <li data-en="Modern interface with dark mode and colorful music effects" data-es="Interfaz moderna con modo oscuro y efectos visuales de música">Modern interface with dark mode and colorful music effects</li>
+                            <li data-en="Music recommendations and user profiles" data-es="Recomendaciones de música y perfiles de usuario">Music recommendations and user profiles</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02. VIDEO GAME SECTION (GRAVITY-SHIFT) -->
+        <section class="project-section section-game reveal" id="game">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 data-en="Interactive Video Game" data-es="Videojuego Interactivo">Interactive Video Game</h2>
+            </div>
+
+            <div class="project-card gamer-theme">
+                <div class="project-media">
+                    <div class="badge-game" data-en="Puzzle Platformer" data-es="Plataformas y Acertijos">Puzzle Platformer</div>
+                    <img src="img/juego.png" alt="Gravity Shift Video Game" class="project-img">
+                </div>
+                <div class="project-details">
+                    <h3 class="project-title-game">Gravity Shift</h3>
+                    
+                    <div class="info-block">
+                        <h4 data-en="Game Overview" data-es="Resumen del Juego">Game Overview</h4>
+                        <p data-en="A fast-paced 2D puzzle platformer adventure where players use gravity inversion to solve puzzles, avoid enemies, and complete every level. Target players are ages 10 and up." data-es="Una aventura dinámica de plataformas y acertijos en 2D donde los jugadores usan la inversión de gravedad para resolver rompecabezas, evitar enemigos y completar cada nivel. Dirigido a jugadores de 10 años en adelante.">A fast-paced 2D puzzle platformer adventure where players use gravity inversion to solve puzzles, avoid enemies, and complete every level. Target players are ages 10 and up.</p>
+                    </div>
+
+                    <div class="info-block">
+                        <h4 data-en="Objective" data-es="Objetivo">Objective</h4>
+                        <p data-en="Control Dorian, a brave young explorer with special gravity boots, to escape a secret research facility. Players must complete 5 levels: Training Room, Laser Factory, Gravity Laboratory, Sky Towers, and Escape Core." data-es="Controla a Dorian, un joven explorador valiente con botas de gravedad especiales, para escapar de una instalación secreta de investigación. Los jugadores deben completar 5 niveles: Sala de Entrenamiento, Fábrica de Láseres, Laboratorio de Gravedad, Torres Celestiales y Núcleo de Escape.">Control Dorian, a brave young explorer with special gravity boots, to escape a secret research facility. Players must complete 5 levels: Training Room, Laser Factory, Gravity Laboratory, Sky Towers, and Escape Core.</p>
+                    </div>
+
+                    <div class="info-block">
+                        <h4 data-en="Game Features & Enemies" data-es="Características del Juego y Enemigos">Game Features & Enemies</h4>
+                        <ul class="feature-list gamer-list">
+                            <li data-en="Reverse gravity, collect energy crystals, and ride moving platforms" data-es="Invertir la gravedad, recolectar cristales de energía y usar plataformas móviles">Reverse gravity, collect energy crystals, and ride moving platforms</li>
+                            <li data-en="Evade Security Robots and Flying Drones" data-es="Evadir Robots de Seguridad y Drones Voladores">Evade Security Robots and Flying Drones</li>
+                            <li data-en="Built with C# using the Unity Game Engine for PC and Mobile" data-es="Desarrollado en C# usando el motor Unity para PC y Dispositivos Móviles">Built with C# using the Unity Game Engine for PC and Mobile</li>
+                            <li data-en="Includes an AI Assistant to give hints and 3 lives with checkpoints" data-es="Incluye un Asistente de IA para dar pistas y 3 vidas con puntos de control">Includes an AI Assistant to give hints and 3 lives with checkpoints</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03. YOGURT PRODUCT WEBSITE -->
+        <section class="project-section section-yogurt reveal" id="yogurt">
+            <div class="yogurt-header">
+                <div class="header-title-row">
+                    <span class="section-number">03</span>
+                    <h2 data-en="Yogurt Product Website" data-es="Sitio Web de Producto de Yogurt">Yogurt Product Website</h2>
+                </div>
+                <p class="section-subtitle" data-en="E-commerce landing page for a premium handcrafted yogurt brand." data-es="Página de venta para una marca de yogurt artesanal de primera calidad.">E-commerce landing page for a premium handcrafted yogurt brand.</p>
+            </div>
+
+            <div class="project-card-grid">
+                <!-- COLUMNA IZQUIERDA: CARRUSEL PURAMENTE CSS -->
+                <div class="pure-css-slider">
+                    <input type="radio" name="yogurt-radio" id="yr-1" checked hidden>
+                    <input type="radio" name="yogurt-radio" id="yr-2" hidden>
+                    <input type="radio" name="yogurt-radio" id="yr-3" hidden>
+                    <input type="radio" name="yogurt-radio" id="yr-4" hidden>
+
+                    <div class="slider-viewport">
+                        <div class="slide-item s1"><img src="img/captura1.png" alt="Yogurt Screen 1"></div>
+                        <div class="slide-item s2"><img src="img/Captura 2.png" alt="Yogurt Screen 2"></div>
+                        <div class="slide-item s3"><img src="img/captura3.png" alt="Yogurt Screen 3"></div>
+                        <div class="slide-item s4"><img src="img/captura4.png" alt="Yogurt Screen 4"></div>
+                    </div>
+
+                    <div class="slider-thumbs">
+                        <label for="yr-1" class="thumb-card t1"><img src="img/captura1.png" alt="Thumb 1"></label>
+                        <label for="yr-2" class="thumb-card t2"><img src="img/Captura 2.png" alt="Thumb 2"></label>
+                        <label for="yr-3" class="thumb-card t3"><img src="img/captura3.png" alt="Thumb 3"></label>
+                        <label for="yr-4" class="thumb-card t4"><img src="img/captura4.png" alt="Thumb 4"></label>
+                    </div>
+
+                    <div class="slider-controls">
+                        <div class="arrow-box arrow-left">
+                            <label for="yr-4" class="arr-btn a-from-1">‹</label>
+                            <label for="yr-1" class="arr-btn a-from-2">‹</label>
+                            <label for="yr-2" class="arr-btn a-from-3">‹</label>
+                            <label for="yr-3" class="arr-btn a-from-4">‹</label>
+                        </div>
+
+                        <div class="dots-box">
+                            <label for="yr-1" class="dot d1"></label>
+                            <label for="yr-2" class="dot d2"></label>
+                            <label for="yr-3" class="dot d3"></label>
+                            <label for="yr-4" class="dot d4"></label>
+                        </div>
+
+                        <div class="arrow-box arrow-right">
+                            <label for="yr-2" class="arr-btn a-from-1">›</label>
+                            <label for="yr-3" class="arr-btn a-from-2">›</label>
+                            <label for="yr-4" class="arr-btn a-from-3">›</label>
+                            <label for="yr-1" class="arr-btn a-from-4">›</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COLUMNA DERECHA: DETALLES DEL PROYECTO -->
+                <div class="project-details-panel">
+                    <div class="info-block">
+                        <h4 class="block-title">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            <span data-en="PROJECT OVERVIEW" data-es="RESUMEN DEL PROYECTO">PROJECT OVERVIEW</span>
+                        </h4>
+                        <p data-en="Tropikal Lezzet offers premium handcrafted yogurts made in small batches using real fruit and soft pearls for a unique sensory experience. Customers can choose from nine flavors, including mango, soursop, berries, and almonds. The yogurts are available individually or in boxes of six or twelve, ordered through WhatsApp. Refrigerated home delivery keeps the products fresh and ensures the ideal texture. The brand aims to turn yogurt into a refreshing gourmet experience." data-es="Tropikal Lezzet ofrece yogures artesanales de alta calidad elaborados en pequeñas tandas con fruta real y perlas suaves para una experiencia sensorial única. Los clientes pueden elegir entre nueve sabores, incluyendo mango, guanábana, frutos rojos y almendras. Los yogures están disponibles de forma individual o en cajas de seis o doce, pedidos a través de WhatsApp. El servicio de entrega refrigerada a domicilio mantiene los productos frescos y garantiza la textura ideal. La marca busca transformar el yogurt en una refrescante experiencia gourmet.">Tropikal Lezzet offers premium handcrafted yogurts made in small batches using real fruit and soft pearls for a unique sensory experience. Customers can choose from nine flavors, including mango, soursop, berries, and almonds. The yogurts are available individually or in boxes of six or twelve, ordered through WhatsApp. Refrigerated home delivery keeps the products fresh and ensures the ideal texture. The brand aims to turn yogurt into a refreshing gourmet experience.</p>
+                    </div>
+
+                    <hr class="panel-divider">
+
+                    <div class="info-block">
+                        <h4 class="block-title">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                            <span data-en="ADDITIONAL DETAILS" data-es="DETALLES ADICIONALES">ADDITIONAL DETAILS</span>
+                        </h4>
+                        <p data-en="I used HTML and CSS to create the website. I focused on the product presentation, colors, images, and an easy-to-use interface." data-es="Utilicé HTML y CSS para crear el sitio web. Me enfoqué en la presentación del producto, los colores, las imágenes y una interfaz fácil de usar.">I used HTML and CSS to create the website. I focused on the product presentation, colors, images, and an easy-to-use interface.</p>
+                    </div>
+
+                    <hr class="panel-divider">
+
+                    <div class="info-block">
+                        <h4 class="block-title">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                            <span data-en="VISUAL FEATURES" data-es="CARACTERÍSTICAS VISUALES">VISUAL FEATURES</span>
+                        </h4>
+                        
+                        <div class="feature-cards-list">
+                            <div class="feature-card-item">
+                                <div class="f-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                                </div>
+                                <div class="f-text">
+                                    <h5 data-en="Modern UI/UX" data-es="Interfaz y Experiencia Moderna">Modern UI/UX</h5>
+                                    <p data-en="Clean and modern interface focused on the food industry." data-es="Interfaz limpia y moderna enfocada en la industria alimentaria.">Clean and modern interface focused on the food industry.</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-card-item">
+                                <div class="f-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="13.5" cy="6.5" r=".5"></circle><circle cx="17.5" cy="10.5" r=".5"></circle><circle cx="8.5" cy="7.5" r=".5"></circle><circle cx="6.5" cy="12.5" r=".5"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.836-.437-1.124-.224-.251-.344-.548-.344-.881 0-.756.684-1.307 1.436-1.307h2.155c3.559 0 6.544-2.88 6.544-6.4C23 5.4 18.2 2 12 2z"></path></svg>
+                                </div>
+                                <div class="f-text">
+                                    <h5 data-en="Cohesive Design" data-es="Diseño Cohesivo">Cohesive Design</h5>
+                                    <p data-en="Cohesive color palette and typography that reflect freshness and natural ingredients." data-es="Paleta de colores y tipografía cohesivas que reflejan frescura e ingredientes naturales.">Cohesive color palette and typography that reflect freshness and natural ingredients.</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-card-item">
+                                <div class="f-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                                </div>
+                                <div class="f-text">
+                                    <h5 data-en="Fully Responsive" data-es="Totalmente Adaptable">Fully Responsive</h5>
+                                    <p data-en="Responsive grid layout that adapts perfectly to all devices." data-es="Diseño en cuadrícula adaptable que se ajusta perfectamente a todos los dispositivos.">Responsive grid layout that adapts perfectly to all devices.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04. RESTAURANT MENU SECTION -->
+<section class="project-section section-restaurant reveal" id="restaurant">
+    <div class="section-header">
+        <span class="section-number">04</span>
+        <h2 data-en="Gourmet Restaurant Menu" data-es="Menú de Restaurante Gourmet">Gourmet Restaurant Menu</h2>
+    </div>
+
+    <div class="restaurant-card">
+        <!-- Columna Izquierda: Logo y Descripción -->
+        <div class="restaurant-sidebar">
+            <div class="restaurant-brand">
+                <div class="restaurant-logo-placeholder">🍷</div>
+                <h3 class="restaurant-name" data-en="Exotic Restaurant" data-es="Restaurante Exótico">Exotic Restaurant</h3>
+            </div>
+
+            <div class="info-block concept-block">
+                <span class="block-label" data-en="CONCEPT & DESCRIPTION" data-es="CONCEPTO Y DESCRIPCIÓN">CONCEPT & DESCRIPTION</span>
+                <p data-en="An exotic culinary journey designed to awaken the senses with unexpected global flavors, aromatic spices, and signature mystic elixirs." data-es="Un viaje culinario exótico diseñado para despertar los sentidos con sabores globales inesperados, especias aromáticas y elixires místicos de la casa.">An exotic culinary journey designed to awaken the senses with unexpected global flavors, aromatic spices, and signature mystic elixirs.</p>
+            </div>
+        </div>
+
+        <!-- Columna Derecha: Contenido del Menú -->
+        <div class="restaurant-main">
+            <h4 class="menu-heading" data-en="Featured Menu Items" data-es="Platos Destacados del Menú">Featured Menu Items</h4>
+
+            <!-- Categoría 1: Appetizers -->
+            <div class="menu-section">
+                <h5 class="category-title" data-en="APPETIZERS THAT AWAKEN YOUR SENSES" data-es="ENTRADAS QUE DESPIERTAN TUS SENTIDOS">APPETIZERS THAT AWAKEN YOUR SENSES</h5>
+                <div class="menu-items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name" data-en="Tuna Tartare" data-es="Tártar de Atún">Tuna Tartare</span>
+                            <span class="item-price">$16.00</span>
+                        </div>
+                        <p class="item-desc" data-en="Fresh tuna, ripe mango, serrano chili, and cilantro" data-es="Atún fresco, mango maduro, chile serrano y cilantro">Fresh tuna, ripe mango, serrano chili, and cilantro</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name" data-en="Exotic Spring Rolls" data-es="Rollitos de Primavera Exóticos">Exotic Spring Rolls</span>
+                            <span class="item-price">$12.00</span>
+                        </div>
+                        <p class="item-desc" data-en="Creamy flan with toasted coconut, Madagascar and vanilla" data-es="Flan cremoso con coco tostado, Madagascar y vainilla">Creamy flan with toasted coconut, Madagascar and vanilla</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name" data-en="Coconut Shrimp Ceviche" data-es="Ceviche de Camarón al Coco">Coconut Shrimp Ceviche</span>
+                            <span class="item-price">$18.00</span>
+                        </div>
+                        <p class="item-desc" data-en="Shrimp marinated in coconut milk, lime, and ginger" data-es="Camarones marinados en leche de coco, lima y jengibre">Shrimp marinated in coconut milk, lime, and ginger</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name" data-en="Exotic Spring Rolls" data-es="Rollitos de Primavera Exóticos">Exotic Spring Rolls</span>
+                            <span class="item-price">$12.00</span>
+                        </div>
+                        <p class="item-desc" data-en="White rum, tamarind with tropical fruit, and soda" data-es="Ron blanco, tamarindo con fruta tropical y soda">White rum, tamarind with tropical fruit, and soda</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categoría 2: Main Courses -->
+            <div class="menu-section">
+                <h5 class="category-title" data-en="MAIN COURSES THAT TELL STORIES" data-es="PLATOS PRINCIPALES QUE CUENTAN HISTORIAS">MAIN COURSES THAT TELL STORIES</h5>
+                <div class="menu-items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name" data-en="Cardamom Curry Lamb" data-es="Cordero al Curry con Cardamomo">Cardamom Curry Lamb</span>
+                            <span class="item-price">$28.00</span>
+                        </div>
+                        <p class="item-desc" data-en="Tender lamb in an aromatic curry with cardamom, turmeric, coconut milk" data-es="Cordero tierno en curry aromático con cardamomo, cúrcuma y leche de coco">Tender lamb in an aromatic curry with cardamom, turmeric, coconut milk</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name" data-en="Wild Mushroom Risotto" data-es="Risotto de Hongos Silvestres">Wild Mushroom Risotto</span>
+                            <span class="item-price">$26.00</span>
+                        </div>
+                        <p class="item-desc" data-en="Fresh grilled in snapper passion fruit, mango, and chili sauce" data-es="Pargo fresco a la parrilla en salsa de maracuyá, mango y chile">Fresh grilled in snapper passion fruit, mango, and chili sauce</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name" data-en="Passion Fruit Snapper" data-es="Pargo al Maracuyá">Passion Fruit Snapper</span>
+                            <span class="item-price">$32.00</span>
+                        </div>
+                        <p class="item-desc" data-en="Fresh grilled snapper passion fruit, mango, and chili sauce" data-es="Pargo fresco a la parrilla con salsa de maracuyá, mango y chile">Fresh grilled snapper passion fruit, mango, and chili sauce</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categorías 3 y 4: Desserts & Drinks -->
+            <div class="menu-two-columns">
+                <div class="menu-column">
+                    <h5 class="category-title" data-en="DESSERTS" data-es="POSTRES">DESSERTS</h5>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name" data-en="Coconut Vanilla Flan" data-es="Flan de Coco y Vainilla">Coconut Vanilla Flan</span>
+                            <span class="item-price">$10.00</span>
+                        </div>
+                        <p class="item-desc" data-en="Coconut Vanilla Flan to creamy fruit, Madagascar chili sauce" data-es="Flan de coco y vainilla con fruta cremosa y salsa de chile Madagascar">Coconut Vanilla Flan to creamy fruit, Madagascar chili sauce</p>
+                    </div>
+                    <div class="menu-item" style="margin-top: 0.8rem;">
+                        <div class="item-header">
+                            <span class="item-name" data-en="Dark Chocolate Mousse" data-es="Mousse de Chocolate Negro">Dark Chocolate Mousse</span>
+                            <span class="item-price">$12.00</span>
+                        </div>
+                        <p class="item-desc" data-en="Creamy flan with toasted coconut and Madagascar vanilla" data-es="Flan cremoso con coco tostado y vainilla de Madagascar">Creamy flan with toasted coconut and Madagascar vanilla</p>
+                    </div>
+                    <div class="menu-item" style="margin-top: 0.8rem;">
+                        <div class="item-header">
+                            <span class="item-name" data-en="Steamed Tropical Fruit" data-es="Fruta Tropical al Vapor">Steamed Tropical Fruit</span>
+                            <span class="item-price">$9.00</span>
+                        </div>
+                        <p class="item-desc" data-en="White rum, tamarind bite, fresh, fruit, and soda" data-es="Ron blanco, toque de tamarindo, fruta fresca y soda">White rum, tamarind bite, fresh, fruit, and soda</p>
+                    </div>
+                </div>
+
+                <div class="menu-column">
+                    <h5 class="category-title" data-en="DRINKS" data-es="BEBIDAS">DRINKS</h5>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name" data-en="Tamarind Mojito" data-es="Mojito de Tamarindo">Tamarind Mojito</span>
+                            <span class="item-price">$14.00</span>
+                        </div>
+                        <p class="item-desc" data-en="Tamarind Mojito, Tamarind" data-es="Mojito de Tamarindo, Tamarindo">Tamarind Mojito, Tamarind</p>
+                    </div>
+                    <div class="menu-item" style="margin-top: 0.8rem;">
+                        <div class="item-header">
+                            <span class="item-name" data-en="Spiced Chai Tea" data-es="Té Chai Especiado">Spiced Chai Tea</span>
+                            <span class="item-price">$8.00</span>
+                        </div>
+                        <p class="item-desc" data-en="Spiced Chai Tea, Spiced Chai Tea" data-es="Té Chai Especiado, Té Chai Especiado">Spiced Chai Tea, Spiced Chai Tea</p>
+                    </div>
+                    <div class="menu-item" style="margin-top: 0.8rem;">
+                        <div class="item-header">
+                            <span class="item-name" data-en="Hibiscus Margarita" data-es="Margarita de Flor de Jamaica">Hibiscus Margarita</span>
+                            <span class="item-price">$15.00</span>
+                        </div>
+                        <p class="item-desc" data-en="Hibiscus Margarita, voil treo rice" data-es="Margarita de Flor de Jamaica, arroz voil treo">Hibiscus Margarita, voil treo rice</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- 05. CV SECTION -->
+<section class="project-section section-cv reveal" id="cv">
+    <div class="section-header">
+        <span class="section-number">05</span>
+        <h2 data-en="Curriculum Vitae" data-es="Hoja de Vida">Curriculum Vitae</h2>
+    </div>
+
+    <div class="cv-card">
+        <div class="cv-sidebar">
+            <div class="cv-profile-pic">
+                <img src="img/perrito elegante.jpg" alt="David Merchan Saldaña" class="profile-img">
+            </div>
+            <h3 class="cv-name">David Merchan Saldaña</h3>
+            <p class="cv-role" data-en="Software Analysis & Development Student" data-es="Estudiante de Análisis y Desarrollo de Software">Software Analysis & Development Student</p>
+
+            <hr class="cv-divider">
+
+            <div class="cv-contact-block">
+                <h4 data-en="Contact Info" data-es="Información de Contacto">Contact Info</h4>
+                <ul>
+                    <li><strong data-en="Email:" data-es="Correo:">Email:</strong> Merchan545@gmail.com</li>
+                    <li><strong data-en="Phone:" data-es="Teléfono:">Phone:</strong> +57 315 289 8566</li>
+                    <li><strong data-en="Location:" data-es="Ubicación:">Location:</strong> Villeta, Colombia</li>
+                </ul>
+            </div>
+
+            <div class="cv-contact-block">
+                <h4 data-en="Leadership" data-es="Liderazgo">Leadership</h4>
+                <ul>
+                    <li><strong data-en="Local Volleyball Team:" data-es="Equipo Local de Voleibol:">Local Volleyball Team:</strong> <span data-en="Defender (2022 - 2023)" data-es="Líbero / Defensa (2022 - 2023)">Defender (2022 - 2023)</span></li>
+                </ul>
+            </div>
+
+            <!-- ENLACE AL DOCUMENTO WORD -->
+            <div class="cv-download-block">
+                <a href="CV_David_Merchan.docx" target="_blank" class="btn-cv-download" data-en="📄 Download Word Document" data-es="📄 Descargar Documento Word">
+                    📄 Download Word Document
+                </a>
+            </div>
+        </div>
+
+        <div class="cv-main">
+            <div class="cv-section-block">
+                <h4 class="cv-heading" data-en="Education" data-es="Educación">Education</h4>
+                <div class="timeline-item">
+                    <h5 data-en="Technology in software analysis and development" data-es="Tecnología en Análisis y Desarrollo de Software">Technology in software analysis and development</h5>
+                    <span class="timeline-date">2025 - 2027</span>
+                    <p>SENA CDAE Villeta — Cundinamarca, Colombia</p>
+                </div>
+            </div>
+
+            <div class="cv-section-block">
+                <h4 class="cv-heading" data-en="Technical Skills" data-es="Habilidades Técnicas">Technical Skills</h4>
+                <div class="skills-tags">
+                    <span class="tag" data-en="Programming" data-es="Programación">Programming</span>
+                    <span class="tag" data-en="Microsoft Access" data-es="Microsoft Access">Microsoft Access</span>
+                    <span class="tag" data-en="Microsoft Excel" data-es="Microsoft Excel">Microsoft Excel</span>
+                    <span class="tag" data-en="Computer Equipment Maintenance" data-es="Mantenimiento de Equipos de Cómputo">Computer Equipment Maintenance</span>
+                </div>
+            </div>
+
+            <div class="cv-section-block">
+                <h4 class="cv-heading" data-en="Work Experience" data-es="Experiencia Laboral">Work Experience</h4>
+                <div class="timeline-item">
+                    <h5 data-en="Junior Programmer / Freelance Developer" data-es="Programador Junior / Desarrollador Independiente">Junior Programmer / Freelance Developer</h5>
+                    <span class="timeline-date" data-en="2025 – Present" data-es="2025 – Presente">2025 – Present</span>
+                    <p data-en="Created small programming projects to develop software skills and applied basic programming concepts to build and enhance software solutions." data-es="Creación de pequeños proyectos de programación para desarrollar habilidades de software y aplicación de conceptos básicos para construir y mejorar soluciones informáticas.">Created small programming projects to develop software skills and applied basic programming concepts to build and enhance software solutions.</p>
+                </div>
+                <div class="timeline-item">
+                    <h5 data-en="Caddie Golf — Payande / Arenal del rio" data-es="Caddie de Golf — Payande / Arenal del Río">Caddie Golf — Payande / Arenal del rio</h5>
+                    <span class="timeline-date" data-en="Present" data-es="Presente">Present</span>
+                    <p data-en="Responsible for providing service to golfers, marking balls, cleaning golf clubs, calculating distances in yards, and dealing with all kinds of people." data-es="Responsable de brindar servicio a los golfistas, marcar bolas, limpiar palos de golf, calcular distancias en yardas y tratar con todo tipo de personas.">Responsible for providing service to golfers, marking balls, cleaning golf clubs, calculating distances in yards, and dealing with all kinds of people.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 06. BOGOTA SECTION -->
+<section id="bogota" class="project-section section-bogota reveal">
+    <div class="section-header">
+        <span class="section-number">06</span>
+        <h2 data-en="Bogotá Project" data-es="Proyecto Bogotá">Bogotá Project</h2>
+    </div>
+    
+    <!-- CUADRO 1: BOGOTÁ -->
+    <div class="project-card">
+        <div class="project-media">
+            <img src="img/Bogotá.jpg" alt="Bogotá City" class="project-img">
+        </div>
+        
+        <div class="project-details">
+            <h3 class="project-title">Bogotá, Colombia</h3>
+            <p><strong data-en="Authors:" data-es="Autores:">Authors:</strong> Luis Garcia & David Merchan</p>
+            
+            <div class="bogota-grid">
+                <div class="bogota-card">
+                    <h3 data-en="General Description" data-es="Descripción General">General Description</h3>
+                    <ul class="feature-list">
+                        <li data-en="Capital and largest city of Colombia[cite: 2]." data-es="Capital y ciudad más grande de Colombia[cite: 2].">Capital and largest city of Colombia[cite: 2].</li>
+                        <li data-en="Located in the Andes mountains at about 2,640 meters above sea level[cite: 2]." data-es="Ubicada en la cordillera de los Andes a unos 2.640 metros sobre el nivel del mar[cite: 2].">Located in the Andes mountains at about 2,640 meters above sea level[cite: 2].</li>
+                        <li data-en="Political, economic, and cultural center[cite: 2]." data-es="Centro político, económico y cultural[cite: 2].">Political, economic, and cultural center[cite: 2].</li>
+                        <li data-en="Population: ~8 million people (urban area)[cite: 2]." data-es="Población: ~8 millones de personas (área urbana)[cite: 2].">Population: ~8 million people (urban area)[cite: 2].</li>
+                    </ul>
+                </div>
+
+                <div class="bogota-card">
+                    <h3 data-en="Education & Health" data-es="Educación y Salud">Education & Health</h3>
+                    <ul class="feature-list">
+                        <li data-en="Around 100+ universities[cite: 2]." data-es="Más de 100 universidades[cite: 2].">Around 100+ universities[cite: 2].</li>
+                        <li data-en="Thousands of schools (public and private)[cite: 2]." data-es="Miles de colegios (públicos y privados)[cite: 2].">Thousands of schools (public and private)[cite: 2].</li>
+                        <li data-en="More than 200 hospitals and clinics[cite: 2]." data-es="Más de 200 hospitales y clínicas[cite: 2].">More than 200 hospitals and clinics[cite: 2].</li>
+                        <li data-en="One of the main education centers in Latin America[cite: 2]." data-es="Uno de los principales centros educativos de América Latina[cite: 2].">One of the main education centers in Latin America[cite: 2].</li>
+                    </ul>
+                </div>
+
+                <div class="bogota-card">
+                    <h3 data-en="Transport" data-es="Transporte">Transport</h3>
+                    <ul class="feature-list">
+                        <li data-en="TransMilenio (bus rapid transit)[cite: 2]." data-es="TransMilenio (sistema de autobús de tránsito rápido)[cite: 2].">TransMilenio (bus rapid transit)[cite: 2].</li>
+                        <li data-en="Public buses, taxis, and ride apps[cite: 2]." data-es="Buses públicos, taxis y aplicaciones de transporte[cite: 2].">Public buses, taxis, and ride apps[cite: 2].</li>
+                        <li data-en="Extensive network of bicycle lanes[cite: 2]." data-es="Extensa red de ciclorrutas[cite: 2].">Extensive network of bicycle lanes[cite: 2].</li>
+                    </ul>
+                </div>
+
+                <div class="bogota-card">
+                    <h3 data-en="Tourist Places & Culture" data-es="Lugares Turísticos y Cultura">Tourist Places & Culture</h3>
+                    <ul class="feature-list">
+                        <li data-en="Monserrate & La Candelaria[cite: 2]." data-es="Monserrate y La Candelaria[cite: 2].">Monserrate & La Candelaria[cite: 2].</li>
+                        <li data-en="Gold Museum & Botero Museum[cite: 2]." data-es="Museo del Oro y Museo Botero[cite: 2].">Gold Museum & Botero Museum[cite: 2].</li>
+                        <li data-en="Over 50 museums and 5,000+ parks (e.g., Simón Bolívar Park)[cite: 2]." data-es="Más de 50 museos y más de 5.000 parques (ej. Parque Simón Bolívar)[cite: 2].">Over 50 museums and 5,000+ parks (e.g., Simón Bolívar Park)[cite: 2].</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CUADRO 2: ANDRÉS CEPEDA -->
+    <div class="project-card cepeda-card">
+        <div class="project-media">
+            <img src="img/cepeda.jpg" alt="Andrés Cepeda" class="project-img">
+        </div>
+        
+        <div class="project-details">
+            <h3 class="project-title" data-en="Famous Person: Andrés Cepeda" data-es="Persona Famosa: Andrés Cepeda">Famous Person: Andrés Cepeda</h3>
+            <p><strong data-en="Role:" data-es="Rol:">Role:</strong> <span data-en="Colombian Singer & Songwriter" data-es="Cantante y Compositor Colombiano">Colombian Singer & Songwriter</span></p>
+            
+            <div class="bogota-grid">
+                <div class="bogota-card">
+                    <h3 data-en="Biography & Profile" data-es="Biografía y Perfil">Biography & Profile</h3>
+                    <ul class="feature-list">
+                        <li><strong data-en="Nationality:" data-es="Nacionalidad:">Nationality:</strong> <span data-en="Colombian." data-es="Colombiana.">Colombian.</span></li>
+                        <li><strong data-en="Profession:" data-es="Profesión:">Profession:</strong> <span data-en="Professional singer and artist." data-es="Cantante profesional y artista.">Professional singer and artist.</span></li>
+                        <li><strong data-en="Personality:" data-es="Personalidad:">Personality:</strong> <span data-en="Calm, romantic, and highly talented." data-es="Tranquilo, romántico y muy talentoso.">Calm, romantic, and highly talented.</span></li>
+                    </ul>
+                </div>
+
+                <div class="bogota-card">
+                    <h3 data-en="Achievements" data-es="Logros">Achievements</h3>
+                    <ul class="feature-list">
+                        <li><strong data-en="Latin Grammy Winner:" data-es="Ganador del Latin Grammy:">Latin Grammy Winner:</strong> <span data-en="Won multiple Latin Grammy Awards." data-es="Ganador de múltiples premios Latin Grammy.">Won multiple Latin Grammy Awards.</span></li>
+                        <li><strong data-en="Poligamia Frontman:" data-es="Líder de Poligamia:">Poligamia Frontman:</strong> <span data-en="Led the iconic 1990s Colombian rock-pop band Poligamia." data-es="Lideró la icónica banda colombiana de rock-pop de los 90, Poligamia.">Led the iconic 1990s Colombian rock-pop band Poligamia.</span></li>
+                        <li><strong data-en="TV Icon:" data-es="Ícono de la Televisión:">TV Icon:</strong> <span data-en="Served as the most beloved and longest-running coach on La Voz Colombia (The Voice)." data-es="Fue el entrenador más querido y con más trayectoria en La Voz Colombia.">Served as the most beloved and longest-running coach on La Voz Colombia (The Voice).</span></li>
+                        <li><strong data-en="Sold-Out Arena Artist:" data-es="Artista de Llenos Totales:">Sold-Out Arena Artist:</strong> <span data-en="Consistently fills major arenas worldwide." data-es="Llena constantemente importantes escenarios a nivel mundial.">Consistently fills major arenas worldwide.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 07. OPINION / CHILDREN AND COFFEE -->
+<section class="project-section section-opinion reveal" id="opinion">
+    <div class="section-header">
+        <span class="section-number">07</span>
+        <h2 data-en="Opinion Article" data-es="Artículo de Opinión">Opinion Article</h2>
+    </div>
+
+    <div class="project-card opinion-theme">
+        
+        <!-- COLUMNA IZQUIERDA: Textos y Listas -->
+        <div class="project-details">
+            <h3 class="project-title" style="text-transform: uppercase;" data-en="What Age Kids Should Be Allowed To Drink Coffee" data-es="A qué edad se debería permitir a los niños tomar café">What Age Kids Should Be Allowed To Drink Coffee</h3>
+            <p style="margin-bottom: 20px; font-weight: 500; color: #3b82f6;" data-en="Authors: Jenni Alejandra Salamanca & David Merchan" data-es="Autores: Jenni Alejandra Salamanca & David Merchan">Authors: Jenni Alejandra Salamanca & David Merchan</p>
+            
+            <div class="info-block">
+                <h4 data-en="Our Opinion" data-es="Nuestra Opinión">Our Opinion</h4>
+                <p data-en="In our opinion, children should not drink coffee until they are at least 12 years old because caffeine can affect their health." data-es="En nuestra opinión, los niños no deberían tomar café hasta tener al menos 12 años, ya que la cafeína puede afectar su salud.">In our opinion, children should not drink coffee until they are at least 12 years old because caffeine can affect their health.</p>
+            </div>
+
+            <div class="opinion-lists">
+                <div class="opinion-list-box advantages">
+                    <h4 data-en="Advantages" data-es="Ventajas">Advantages</h4>
+                    <ul class="feature-list">
+                        <li data-en="Coffee gives energy" data-es="El café da energía">Coffee gives energy</li>
+                        <li data-en="It helps you stay awake" data-es="Ayuda a mantenerse despierto">It helps you stay awake</li>
+                        <li data-en="It can improve concentration" data-es="Puede mejorar la concentración">It can improve concentration</li>
+                    </ul>
+                </div>
+                <div class="opinion-list-box disadvantages">
+                    <h4 data-en="Disadvantages" data-es="Desventajas">Disadvantages</h4>
+                    <ul class="feature-list">
+                        <li data-en="It can cause insomnia" data-es="Puede causar insomnio">It can cause insomnia</li>
+                        <li data-en="It may cause anxiety" data-es="Puede provocar ansiedad">It may cause anxiety</li>
+                        <li data-en="It can increase heart rate" data-es="Puede aumentar la frecuencia cardíaca">It can increase heart rate</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- COLUMNA DERECHA: Imagen -->
+        <div class="project-media">
+            <img src="img/cafe.png" alt="Kids and Coffee Opinion" class="opinion-img">
+        </div>
+
+    </div>
+</section>
+
+<!-- 08. CONTACT SECTION -->
+<section class="project-section section-contact reveal" id="contact">
+    <div class="section-header">
+        <span class="section-number">08</span>
+        <h2 data-en="Contact" data-es="Contacto">Contact</h2>
+    </div>
+
+    <div class="contact-card">
+        <!-- Tarjetas de Información de Contacto -->
+        <div class="contact-info-grid">
+            <div class="info-item">
+                <div class="info-icon">📍</div>
+                <div class="info-text">
+                    <h4 data-en="Address" data-es="Dirección">Address</h4>
+                    <p>Villeta Cundinamarca</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">📞</div>
+                <div class="info-text">
+                    <h4 data-en="Call Me" data-es="Llamarme">Call Me</h4>
+                    <p>+57 315 289 8566</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">✉️</div>
+                <div class="info-text">
+                    <h4 data-en="Email Us" data-es="Correo Electrónico">Email Us</h4>
+                    <p>Merchan545@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">🌎</div>
+                <div class="info-text">
+                    <h4 data-en="Social Profiles" data-es="Perfiles Sociales">Social Profiles</h4>
+                    <div class="social-links">
+                        <a href="#" title="WhatsApp"><img src="img/whatsapp.png" alt="WhatsApp"></a>
+                        <a href="#" title="Facebook"><img src="img/facebook.png" alt="Facebook"></a>
+                        <a href="#" title="Instagram"><img src="img/instagram.png" alt="Instagram"></a>
+                        <a href="#" title="LinkedIn"><img src="img/linkedin.png" alt="LinkedIn"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Formulario de Contacto -->
+        <form id="contactForm" class="contact-form">
+            <div class="form-row">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Your Name" data-en-placeholder="Your Name" data-es-placeholder="Tu Nombre" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Your Email" data-en-placeholder="Your Email" data-es-placeholder="Tu Correo Electrónico" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="subject" placeholder="Subject" data-en-placeholder="Subject" data-es-placeholder="Asunto" required>
+            </div>
+
+            <div class="form-group">
+                <textarea id="message" rows="5" placeholder="Message" data-en-placeholder="Message" data-es-placeholder="Mensaje" required></textarea>
+            </div>
+
+            <div class="form-action">
+                <button type="submit" class="btn-send" data-en="Send Message" data-es="Enviar Mensaje">Send Message</button>
+            </div>
+
+            <!-- Contenedor del Mensaje de Éxito -->
+            <div id="formSuccess" class="form-success-msg" style="display: none;" data-en="✓ Your information has been saved and sent successfully." data-es="✓ Tu información ha sido guardada y enviada correctamente.">
+                ✓ Tu información ha sido guardada y enviada correctamente.
+            </div>
+        </form>
+    </div>
+</section>
+<!-- ==========================================================================
+   09. SKILLS SECTION
+   ========================================================================== -->
+<section class="project-section section-skills reveal" id="skills">
+    <div class="section-header">
+        <span class="section-number">09</span>
+        <h2 data-en="My Skills" data-es="Mis Habilidades">My Skills</h2>
+    </div>
+
+    <div class="skills-card">
+        <div class="skills-grid">
+            <!-- Columna Izquierda -->
+            <div class="skills-column">
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">HTML</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 90%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">CSS</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 85%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 80%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna Derecha -->
+            <div class="skills-column">
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">PHP</span>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 75%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name" data-en="Databases" data-es="Bases de Datos">Databases</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 80%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">WordPress / CMS</span>
+                        <span class="skill-percentage">70%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 70%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- ==========================================================================
+   FOOTER SECTION
+   ========================================================================== -->
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-grid">
+            <!-- Columna 1: Marca, Descripción y Redes -->
+            <div class="footer-col footer-brand-col">
+                <h3 class="footer-brand">David Merchan</h3>
+                <p class="footer-bio" data-en="Software Analysis & Development student crafting accessible, human-centered digital experiences. Always happy to talk about a new idea." data-es="Estudiante de Análisis y Desarrollo de Software creando experiencias digitales accesibles y centradas en el usuario. Siempre abierto a conversar sobre nuevas ideas.">
+                    Software Analysis & Development student crafting accessible, human-centered digital experiences. Always happy to talk about a new idea.
+                </p>
+                <div class="footer-socials">
+                    <a href="#" title="X">𝕏</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="GitHub">🐙</a>
+                </div>
+            </div>
+
+            <!-- Columna 2: Navegación -->
+            <div class="footer-col">
+                <h4 class="footer-title" data-en="Navigate" data-es="Navegación">Navigate</h4>
+                <ul class="footer-links">
+                    <li><a href="#restaurant" data-en="Restaurant" data-es="Restaurante">Restaurant</a></li>
+                    <li><a href="#cv" data-en="Curriculum Vitae" data-es="Hoja de Vida">Curriculum Vitae</a></li>
+                    <li><a href="#bogota" data-en="Bogotá Project" data-es="Proyecto Bogotá">Bogotá Project</a></li>
+                    <li><a href="#opinion" data-en="Opinion Article" data-es="Artículo de Opinión">Opinion Article</a></li>
+                    <li><a href="#contact" data-en="Contact" data-es="Contacto">Contact</a></li>
+                    <li><a href="#skills" data-en="Skills" data-es="Habilidades">Skills</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 3: Especialidades -->
+            <div class="footer-col">
+                <h4 class="footer-title" data-en="What I Do" data-es="Especialidades">What I Do</h4>
+                <ul class="footer-links">
+                    <li><a href="#" data-en="Software Development" data-es="Desarrollo de Software">Software Development</a></li>
+                    <li><a href="#" data-en="Front-End Web Design" data-es="Diseño Web Front-End">Front-End Web Design</a></li>
+                    <li><a href="#" data-en="Database Management" data-es="Gestión de Bases de Datos">Database Management</a></li>
+                    <li><a href="#" data-en="Equipment Maintenance" data-es="Mantenimiento de Equipos">Equipment Maintenance</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 4: Contacto Rápido -->
+            <div class="footer-col">
+                <h4 class="footer-title" data-en="Say Hello" data-es="Contacto">Say Hello</h4>
+                <div class="footer-contact">
+                    <p data-en="Villeta, Cundinamarca, Colombia" data-es="Villeta, Cundinamarca, Colombia">Villeta, Cundinamarca, Colombia</p>
+                    <p><span data-en="Phone:" data-es="Teléfono:">Phone:</span> +57 315 289 8566</p>
+                    <p><span data-en="Email:" data-es="Correo:">Email:</span> Merchan545@gmail.com</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Barra de Copyright -->
+        <div class="footer-bottom">
+            <p>&copy; Copyright <strong>David Merchan</strong>. <span data-en="All Rights Reserved" data-es="Todos los derechos reservados">All Rights Reserved</span></p>
+        </div>
+    </div>
+
+    <button id="scrollTopBtn" class="scroll-top-btn" title="Ir al inicio">↑</button>
+</footer>
+
+<!-- Main JavaScript -->
+<script src="js/script.js"></script>
+</body>
+</html>
